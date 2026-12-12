@@ -6,6 +6,7 @@
 
 - 線上播放（資源營宣傳版）：https://shang-ying.github.io/a-stone-journey-short/
 - 完整版（十七站）：https://shang-ying.github.io/a-stone-journey/
+- 精簡版（三個研究領域）：https://shang-ying.github.io/a-stone-journey-brief/
 - 整部片是單一檔案 `index.html`，下載後離線也能播放。
 
 ## 操作
